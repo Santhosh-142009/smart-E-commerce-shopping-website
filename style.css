@@ -1,0 +1,146 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+    color: #333;
+}
+
+header {
+    background: #172554;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+header input {
+    padding: 12px;
+    width: 40%;
+    border: none;
+    border-radius: 6px;
+}
+
+button {
+    background: #f59e0b;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d97706;
+}
+
+.hero {
+    background: linear-gradient(120deg, #2563eb, #172554);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.hero a {
+    display: inline-block;
+    background: #f59e0b;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+#products, #cart-section {
+    padding: 40px 5%;
+    text-align: center;
+}
+
+#products h2, #cart-section h2 {
+    margin-bottom: 30px;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.product {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000015;
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product h3 {
+    margin: 15px 0;
+}
+
+.product p {
+    color: #2563eb;
+    font-size: 20px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+#cart-section {
+    background: white;
+    margin: 30px 5%;
+    border-radius: 10px;
+}
+
+#cart-items p {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    header input {
+        width: 100%;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+}
